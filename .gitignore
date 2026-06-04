@@ -1,0 +1,8 @@
+# Build output
+GridTerm.app/
+*.o
+*.dSYM/
+.build/
+
+# macOS
+.DS_Store
